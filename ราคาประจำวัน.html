@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ราคาประจำวัน | ป.ทวีทรัพย์พืชผล</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Sarabun", sans-serif;
+      background: url('pic/ข้าวโพด.jpg') center/cover no-repeat;
+    }
+
+    .container {
+      backdrop-filter: blur(12px);
+      background: rgba(255,255,255,0.45);
+      border-radius: 20px;
+      width: 90%;
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.25);
+    }
+
+    header {
+      text-align: center;
+      font-size: 34px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .date {
+      text-align: center;
+      font-size: 18px;
+      margin-bottom: 30px;
+      color: #333;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: rgba(255,255,255,0.95);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+
+    th, td {
+      padding: 16px;
+      text-align: center;
+      font-size: 18px;
+    }
+
+    th {
+      background: #2e7d32;
+      color: white;
+      font-size: 19px;
+    }
+
+    tr:nth-child(even) {
+      background: #f1f8f4;
+    }
+
+    tr:hover {
+      background: #e0f2f1;
+    }
+
+    .unit {
+      color: #555;
+      font-size: 16px;
+    }
+
+    .note {
+      margin-top: 30px;
+      background: rgba(255,255,255,0.85);
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    footer {
+      margin-top: 30px;
+      text-align: center;
+      padding: 20px;
+      background: rgba(255,255,255,0.45);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      font-size: 16px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    @media (max-width: 600px) {
+      th, td {
+        font-size: 16px;
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header>ราคาประจำวัน</header>
+    <div class="date">
+      อัปเดตราคาล่าสุด : 26 ธันวาคม 2568
+    </div>
+
+    <table>
+      <tr>
+        <th>ผลผลิต</th>
+        <th>ราคา</th>
+        <th>หน่วย</th>
+        <th>หมายเหตุ</th>
+      </tr>
+
+      <tr>
+        <td>ข้าวโพด</td>
+        <td>6.50</td>
+        <td class="unit">บาท / กก.</td>
+        <td>ความชื้นไม่เกิน 14%</td>
+      </tr>
+
+      <tr>
+        <td>ถั่วเขียว</td>
+        <td>22.40</td>
+        <td class="unit">บาท / กก.</td>
+        <td>เมล็ดแห้ง สะอาด</td>
+      </tr>
+
+      <tr>
+        <td>งาแดง/งาดำ</td>
+        <td>42</td>
+        <td class="unit">บาท / กก.</td>
+        <td>คัดคุณภาพ</td>
+      </tr>
+
+      <tr>
+        <td>มันสำปะหลัง</td>
+        <td>2.80</td>
+        <td class="unit">บาท / กก.</td>
+        <td>แป้ง 25%</td>
+      </tr>
+
+      <tr>
+        <td>ไม้รวม</td>
+        <td>730</td>
+        <td class="unit">บาท / ตัน</td>
+        <td>คละชนิด</td>
+      </tr>
+
+      <tr>
+        <td>ไม้มะขาม</td>
+        <td>650</td>
+        <td class="unit">บาท / ตัน</td>
+        <td>ไม้แห้ง</td>
+      </tr>
+
+    </table>
+
+    <div class="note">
+      <strong>หมายเหตุ :</strong><br>
+      • ราคาดังกล่าวอาจเปลี่ยนแปลงตามสภาพตลาดในแต่ละวัน<br>
+      • กรุณาติดต่อสอบถามราคาก่อนนำผลผลิตมาจำหน่าย<br>
+    </div>
+
+    <footer>
+        <p>ป.ทวีทรัพย์พืชผล</p>
+        <p>ที่อยู่ : 98 ม.6 ต.หน้าพระลาน อ.เฉลิมพระเกียรติ จ.สระบุรี | โทร : 0923970600 ปราการ</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ข่าวสาร | ป.ทวีทรัพย์พืชผล</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Sarabun", sans-serif;
+      background: url('pic/ข้าวโพด.jpg') center/cover no-repeat;
+    }
+
+    .container {
+      backdrop-filter: blur(12px);
+      background: rgba(255,255,255,0.45);
+      border-radius: 20px;
+      width: 90%;
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.25);
+    }
+
+    header {
+      text-align: center;
+      font-size: 34px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-size: 18px;
+      margin-bottom: 40px;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .news-card {
+      background: rgba(255,255,255,0.95);
+      border-radius: 18px;
+      padding: 25px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .news-card:hover {
+      transform: translateY(-8px);
+    }
+
+    .news-card h3 {
+      margin-top: 0;
+      color: #2e7d32;
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .news-card p {
+      font-size: 17px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    .time-box {
+      margin-top: 40px;
+      background: rgba(255,255,255,0.9);
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      font-size: 18px;
+      line-height: 1.8;
+    }
+
+    .season-box {
+      margin-top: 30px;
+      background: rgba(255,255,255,0.9);
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    .season-box h3 {
+      color: #2e7d32;
+      margin-top: 0;
+      font-size: 22px;
+    }
+
+    ul {
+      padding-left: 20px;
+      font-size: 17px;
+      line-height: 1.8;
+    }
+
+    footer {
+      margin-top: 40px;
+      text-align: center;
+      padding: 20px;
+      background: rgba(255,255,255,0.45);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      font-size: 16px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <header>ข่าวสาร</header>
+    <div class="subtitle">
+      ข่าวประชาสัมพันธ์ และข้อมูลสำคัญจาก ป.ทวีทรัพย์พืชผล
+    </div>
+
+    <section class="news-grid">
+
+      <div class="news-card">
+        <h3>📢 แจ้งเกษตรกร</h3>
+        <p>
+          ทางลานรับซื้อขอความร่วมมือเกษตรกรนำผลผลิตที่สะอาด  
+          และมีคุณภาพตามมาตรฐาน เพื่อให้ได้ราคาที่เหมาะสม
+        </p>
+      </div>
+
+      <div class="news-card">
+        <h3>📌 ประกาศราคา</h3>
+        <p>
+          ราคาผลผลิตมีการปรับเปลี่ยนทุกวัน  
+          กรุณาตรวจสอบราคาประจำวันก่อนนำผลผลิตมาจำหน่าย
+        </p>
+      </div>
+
+      <div class="news-card">
+        <h3>🚚 การรับซื้อ</h3>
+        <p>
+          ทางลานรับซื้อให้บริการชั่งน้ำหนักอย่างโปร่งใส  
+          และจ่ายเงินรวดเร็วภายในวันเดียว
+        </p>
+      </div>
+
+    </section>
+
+    <!-- เวลาเปิด-ปิด -->
+    <div class="time-box">
+      <strong>⏰ เวลาเปิด – ปิด รับซื้อผลผลิต</strong><br>
+      เปิดทุกวัน : <strong>08.00 – 17.00 น.</strong><br>
+      (หยุดวันนักขัตฤกษ์บางวัน กรุณาสอบถามล่วงหน้า)
+    </div>
+
+    <!-- ผลผลิตตามฤดูกาล -->
+    <div class="season-box">
+      <h3>🌾 ผลผลิตตามฤดูกาล</h3>
+      <ul>
+        <li>ข้าวโพด : พฤศจิกายน – กุมภาพันธ์</li>
+        <li>ถั่วเขียว : มกราคม – มีนาคม</li>
+        <li>งา : กุมภาพันธ์ – เมษายน</li>
+        <li>มันสำปะหลัง : รับซื้อทั้งปี</li>
+        <li>ไม้รวม / ไม้มะขาม : รับซื้อตามรอบตัด</li>
+      </ul>
+    </div>
+
+    <footer>
+        <p>ป.ทวีทรัพย์พืชผล</p>
+        <p>ที่อยู่ : 98 ม.6 ต.หน้าพระลาน อ.เฉลิมพระเกียรติ จ.สระบุรี | โทร : 0923970600 ปราการ</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
